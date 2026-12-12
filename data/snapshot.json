@@ -1,84 +1,84 @@
 {
   "fx": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "rates": {
       "usd": {
-        "AUD": 1.5187,
-        "BRL": 5.7119,
-        "CAD": 1.4307,
-        "CHF": 0.85896,
-        "CNY": 6.6722,
-        "EUR": 0.92123,
-        "GBP": 0.76848,
-        "HKD": 7.8311,
-        "INR": 92.78,
+        "AUD": 1.5306,
+        "BRL": 5.7373,
+        "CAD": 1.4348,
+        "CHF": 0.85924,
+        "CNY": 6.6806,
+        "EUR": 0.92421,
+        "GBP": 0.77177,
+        "HKD": 7.8328,
+        "INR": 92.42,
         "JPY": 161.2,
-        "KRW": 1322.24,
-        "MXN": 19.8204,
-        "NZD": 1.8486,
-        "SGD": 1.293
+        "KRW": 1325.5,
+        "MXN": 19.9094,
+        "NZD": 1.8544,
+        "SGD": 1.2961
       }
     },
     "change_1d": {
-      "AUD": 0.1,
-      "BRL": 0.41,
-      "CAD": 0.48,
-      "CHF": 0.46,
-      "CNY": -0.03,
-      "EUR": 0.23,
-      "GBP": 0.26,
-      "HKD": 0.04,
-      "INR": 0.3,
-      "JPY": 0.01,
-      "KRW": 0.21,
-      "MXN": 0.12,
-      "NZD": 0.38,
-      "SGD": 0.03
+      "AUD": 0.78,
+      "BRL": 0.44,
+      "CAD": 0.29,
+      "CHF": 0.03,
+      "CNY": 0.13,
+      "EUR": 0.32,
+      "GBP": 0.43,
+      "HKD": 0.02,
+      "INR": -0.39,
+      "JPY": 0.0,
+      "KRW": 0.25,
+      "MXN": 0.45,
+      "NZD": 0.31,
+      "SGD": 0.24
     },
     "change_7d": {
-      "AUD": 0.4,
-      "BRL": 2.74,
-      "CAD": 0.2,
-      "CHF": 2.23,
-      "CNY": 0.3,
-      "EUR": 0.36,
-      "GBP": 0.27,
-      "HKD": -0.02,
-      "INR": 0.51,
-      "JPY": 0.98,
-      "KRW": -0.65,
-      "MXN": 0.62,
-      "NZD": 0.34,
-      "SGD": 0.11
+      "AUD": 1.78,
+      "BRL": 3.25,
+      "CAD": 0.64,
+      "CHF": 1.94,
+      "CNY": 0.24,
+      "EUR": 0.8,
+      "GBP": 0.76,
+      "HKD": -0.06,
+      "INR": -0.09,
+      "JPY": 0.83,
+      "KRW": -0.15,
+      "MXN": 1.67,
+      "NZD": 0.94,
+      "SGD": 0.36
     },
     "change_1m": {
-      "AUD": 4.85,
-      "BRL": 2.89,
-      "CAD": 1.21,
-      "CHF": 4.67,
-      "CNY": 0.03,
-      "EUR": 3.31,
-      "GBP": 3.15,
-      "HKD": -0.18,
-      "INR": -1.22,
-      "JPY": 1.91,
-      "KRW": -1.25,
-      "MXN": 6.83,
-      "NZD": 4.04,
-      "SGD": 1.15
+      "AUD": 4.99,
+      "BRL": 3.25,
+      "CAD": 0.79,
+      "CHF": 3.54,
+      "CNY": 0.15,
+      "EUR": 2.84,
+      "GBP": 2.7,
+      "HKD": -0.16,
+      "INR": -1.36,
+      "JPY": 1.24,
+      "KRW": -0.85,
+      "MXN": 6.7,
+      "NZD": 3.54,
+      "SGD": 1.05
     }
   },
   "rates": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "values": {
       "fed_funds": 3.88,
       "ecb_refi": 2.65,
       "de_10y": 3.4159090909,
       "jp_10y": 2.755,
-      "vix": 20.73,
-      "us_10y_breakeven": 2.13,
-      "us_5y_breakeven": 2.14,
-      "em_bond_index": 3563.27,
+      "vix": 26.23,
+      "us_10y_breakeven": 2.09,
+      "us_5y_breakeven": 2.09,
+      "em_bond_index": 3568.81,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
       "rba_rate": 4.1,
@@ -90,20 +90,20 @@
       "china_lpr5y": 3.6,
       "cn_2y": 1.55,
       "cn_10y": 1.8,
-      "us_2y": 4.78,
-      "us_5y": 4.78,
-      "us_10y": 4.93,
-      "us_30y": 5.3
+      "us_2y": 4.74,
+      "us_5y": 4.73,
+      "us_10y": 4.88,
+      "us_30y": 5.26
     },
     "change_1w": {
       "fed_funds": 0.0,
       "ecb_refi": 0.0,
       "de_10y": 0.0,
       "jp_10y": 0.0,
-      "vix": 2.27,
-      "us_10y_breakeven": 0.02,
-      "us_5y_breakeven": 0.02,
-      "em_bond_index": 20.61,
+      "vix": 7.77,
+      "us_10y_breakeven": -0.02,
+      "us_5y_breakeven": -0.03,
+      "em_bond_index": 26.15,
       "boj_rate": 0.0,
       "boe_rate": 0.0,
       "rba_rate": 0.0,
@@ -114,25 +114,34 @@
       "china_lpr1y": 0.0,
       "china_lpr5y": 0.0,
       "cn_2y": 0.0,
-      "cn_10y": 0.0
+      "cn_10y": 0.0,
+      "us_2y": -0.05,
+      "us_5y": -0.11,
+      "us_10y": -0.13,
+      "us_30y": -0.11
     }
   },
   "indicators": {
-    "us_2s10s": 15.0,
-    "cn_us_10y": -313.0
+    "us_2s10s": 14.0,
+    "cn_us_10y": -308.0
   },
   "market_indicators": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "values": {
-      "vix": 20.73,
-      "us_10y_breakeven": 2.13,
-      "us_5y_breakeven": 2.14,
-      "em_bond_index": 3563.27
+      "vix": 26.23,
+      "us_10y_breakeven": 2.09,
+      "us_5y_breakeven": 2.09,
+      "em_bond_index": 3568.81
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "info",
+      "message": "AUD/USD moved +0.78% today"
+    }
+  ],
   "meta": {
-    "updated": "2026-12-11T06:21:56.150014",
+    "updated": "2026-12-12T06:19:28.619791",
     "source": "Rates Monitor (GH Actions)"
   }
 }
