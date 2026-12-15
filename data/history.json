@@ -11669,6 +11669,24 @@
         "NZD": 1.8544,
         "SGD": 1.2961
       }
+    },
+    "2026-12-14": {
+      "usd": {
+        "AUD": 1.542,
+        "BRL": 5.7655,
+        "CAD": 1.442,
+        "CHF": 0.86535,
+        "CNY": 6.692,
+        "EUR": 0.92989,
+        "GBP": 0.77681,
+        "HKD": 7.833,
+        "INR": 92.19,
+        "JPY": 161.87,
+        "KRW": 1325.38,
+        "MXN": 19.9321,
+        "NZD": 1.8638,
+        "SGD": 1.2989
+      }
     }
   },
   "rates": {
@@ -23923,6 +23941,31 @@
       "us_10y_breakeven": 2.09,
       "us_5y_breakeven": 2.09,
       "em_bond_index": 3568.81,
+      "boj_rate": 0.5,
+      "boe_rate": 4.25,
+      "rba_rate": 4.1,
+      "boc_rate": 2.75,
+      "snb_rate": 0.5,
+      "rbi_rate": 6.0,
+      "bok_rate": 2.75,
+      "china_lpr1y": 3.1,
+      "china_lpr5y": 3.6,
+      "cn_2y": 1.55,
+      "cn_10y": 1.8,
+      "us_2y": 4.72,
+      "us_5y": 4.7,
+      "us_10y": 4.86,
+      "us_30y": 5.24
+    },
+    "2026-12-15": {
+      "fed_funds": 3.88,
+      "ecb_refi": 2.65,
+      "de_10y": 3.4159090909,
+      "jp_10y": 2.755,
+      "vix": 23.25,
+      "us_10y_breakeven": 2.08,
+      "us_5y_breakeven": 2.07,
+      "em_bond_index": 3568.98,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
       "rba_rate": 4.1,
