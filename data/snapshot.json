@@ -69,15 +69,15 @@
     }
   },
   "rates": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "values": {
       "fed_funds": 3.88,
       "ecb_refi": 2.65,
       "de_10y": 3.2955,
       "jp_10y": 2.64,
       "vix": 20.38,
-      "us_10y_breakeven": 2.13,
-      "us_5y_breakeven": 2.11,
+      "us_10y_breakeven": 2.14,
+      "us_5y_breakeven": 2.13,
       "em_bond_index": 3553.35,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
@@ -92,8 +92,8 @@
       "cn_10y": 1.8,
       "us_2y": 4.81,
       "us_5y": 4.82,
-      "us_10y": 4.99,
-      "us_30y": 5.38
+      "us_10y": 4.98,
+      "us_30y": 5.37
     },
     "change_1w": {
       "fed_funds": 0.0,
@@ -101,8 +101,8 @@
       "de_10y": -0.12,
       "jp_10y": -0.115,
       "vix": -5.85,
-      "us_10y_breakeven": 0.04,
-      "us_5y_breakeven": 0.02,
+      "us_10y_breakeven": 0.05,
+      "us_5y_breakeven": 0.04,
       "em_bond_index": -15.46,
       "boj_rate": 0.0,
       "boe_rate": 0.0,
@@ -114,19 +114,23 @@
       "china_lpr1y": 0.0,
       "china_lpr5y": 0.0,
       "cn_2y": 0.0,
-      "cn_10y": 0.0
+      "cn_10y": 0.0,
+      "us_2y": 0.09,
+      "us_5y": 0.12,
+      "us_10y": 0.12,
+      "us_30y": 0.13
     }
   },
   "indicators": {
-    "us_2s10s": 18.0,
-    "cn_us_10y": -319.0
+    "us_2s10s": 17.0,
+    "cn_us_10y": -318.0
   },
   "market_indicators": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "values": {
       "vix": 20.38,
-      "us_10y_breakeven": 2.13,
-      "us_5y_breakeven": 2.11,
+      "us_10y_breakeven": 2.14,
+      "us_5y_breakeven": 2.13,
       "em_bond_index": 3553.35
     }
   },
@@ -141,7 +145,7 @@
     }
   ],
   "meta": {
-    "updated": "2026-12-18T17:57:57.914788",
+    "updated": "2026-12-19T05:53:47.273994",
     "source": "Rates Monitor (GH Actions)"
   }
 }
