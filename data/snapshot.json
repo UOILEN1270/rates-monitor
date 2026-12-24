@@ -69,15 +69,15 @@
     }
   },
   "rates": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "values": {
       "fed_funds": 3.88,
       "ecb_refi": 2.9,
       "de_10y": 3.2955,
       "jp_10y": 2.64,
       "vix": 17.35,
-      "us_10y_breakeven": 2.16,
-      "us_5y_breakeven": 2.16,
+      "us_10y_breakeven": 2.17,
+      "us_5y_breakeven": 2.18,
       "em_bond_index": 3555.65,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
@@ -90,10 +90,10 @@
       "china_lpr5y": 3.6,
       "cn_2y": 1.55,
       "cn_10y": 1.8,
-      "us_2y": 4.85,
-      "us_5y": 4.86,
-      "us_10y": 5.02,
-      "us_30y": 5.41
+      "us_2y": 4.86,
+      "us_5y": 4.87,
+      "us_10y": 5.03,
+      "us_30y": 5.42
     },
     "change_1w": {
       "fed_funds": 0.0,
@@ -114,29 +114,25 @@
       "china_lpr1y": 0.0,
       "china_lpr5y": 0.0,
       "cn_2y": 0.0,
-      "cn_10y": 0.0,
-      "us_2y": 0.04,
-      "us_5y": 0.04,
-      "us_10y": 0.04,
-      "us_30y": 0.04
+      "cn_10y": 0.0
     }
   },
   "indicators": {
     "us_2s10s": 17.0,
-    "cn_us_10y": -322.0
+    "cn_us_10y": -323.0
   },
   "market_indicators": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "values": {
       "vix": 17.35,
-      "us_10y_breakeven": 2.16,
-      "us_5y_breakeven": 2.16,
+      "us_10y_breakeven": 2.17,
+      "us_5y_breakeven": 2.18,
       "em_bond_index": 3555.65
     }
   },
   "alerts": [],
   "meta": {
-    "updated": "2026-12-23T19:26:17.886025",
+    "updated": "2026-12-24T06:59:56.843364",
     "source": "Rates Monitor (GH Actions)"
   }
 }
