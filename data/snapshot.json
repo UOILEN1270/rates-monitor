@@ -1,71 +1,71 @@
 {
   "fx": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "rates": {
       "usd": {
-        "AUD": 1.5345,
-        "BRL": 5.6492,
-        "CAD": 1.4364,
-        "CHF": 0.8648,
-        "CNY": 6.6791,
-        "EUR": 0.93502,
-        "GBP": 0.78278,
-        "HKD": 7.8378,
-        "INR": 92.89,
-        "JPY": 161.95,
-        "KRW": 1334.75,
-        "MXN": 19.9364,
-        "NZD": 1.8565,
-        "SGD": 1.2991
+        "AUD": 1.5383,
+        "BRL": 5.6777,
+        "CAD": 1.435,
+        "CHF": 0.86513,
+        "CNY": 6.6831,
+        "EUR": 0.93659,
+        "GBP": 0.78241,
+        "HKD": 7.8392,
+        "INR": 93.5,
+        "JPY": 162.57,
+        "KRW": 1339.4,
+        "MXN": 19.9579,
+        "NZD": 1.8594,
+        "SGD": 1.3011
       }
     },
     "change_1d": {
-      "AUD": -0.31,
-      "BRL": -0.05,
-      "CAD": -0.12,
-      "CHF": -0.16,
-      "CNY": -0.36,
-      "EUR": -0.16,
-      "GBP": -0.1,
-      "HKD": 0.01,
-      "INR": 0.04,
-      "JPY": 0.12,
-      "KRW": -0.3,
-      "MXN": -0.54,
-      "NZD": -0.23,
-      "SGD": -0.16
+      "AUD": 0.25,
+      "BRL": 0.5,
+      "CAD": -0.1,
+      "CHF": 0.04,
+      "CNY": 0.06,
+      "EUR": 0.17,
+      "GBP": -0.05,
+      "HKD": 0.02,
+      "INR": 0.66,
+      "JPY": 0.38,
+      "KRW": 0.35,
+      "MXN": 0.11,
+      "NZD": 0.16,
+      "SGD": 0.15
     },
     "change_7d": {
-      "AUD": -1.15,
-      "BRL": -2.31,
-      "CAD": -0.47,
-      "CHF": -0.42,
-      "CNY": -0.29,
-      "EUR": 0.36,
-      "GBP": 0.4,
-      "HKD": 0.05,
-      "INR": 0.97,
-      "JPY": -0.06,
-      "KRW": -0.51,
-      "MXN": 0.78,
-      "NZD": -0.64,
-      "SGD": -0.14
+      "AUD": -1.54,
+      "BRL": -1.32,
+      "CAD": -0.65,
+      "CHF": -0.7,
+      "CNY": -0.43,
+      "EUR": 0.25,
+      "GBP": -0.16,
+      "HKD": 0.06,
+      "INR": 1.52,
+      "JPY": 0.35,
+      "KRW": -0.9,
+      "MXN": 0.47,
+      "NZD": -0.77,
+      "SGD": -0.12
     },
     "change_1m": {
-      "AUD": 1.91,
-      "BRL": -3.76,
-      "CAD": 0.26,
-      "CHF": 3.24,
-      "CNY": 0.22,
-      "EUR": 2.51,
-      "GBP": 2.53,
-      "HKD": -0.05,
-      "INR": -0.03,
-      "JPY": 1.81,
-      "KRW": -0.73,
-      "MXN": 3.47,
-      "NZD": 1.57,
-      "SGD": 0.71
+      "AUD": 1.06,
+      "BRL": -3.79,
+      "CAD": 0.65,
+      "CHF": 4.13,
+      "CNY": 0.11,
+      "EUR": 2.42,
+      "GBP": 2.18,
+      "HKD": 0.02,
+      "INR": 1.37,
+      "JPY": 2.04,
+      "KRW": -0.45,
+      "MXN": 1.31,
+      "NZD": 1.43,
+      "SGD": 0.7
     }
   },
   "rates": {
@@ -75,10 +75,10 @@
       "ecb_refi": 2.9,
       "de_10y": 3.2955,
       "jp_10y": 2.64,
-      "vix": 15.68,
+      "vix": 14.82,
       "us_10y_breakeven": 2.17,
-      "us_5y_breakeven": 2.16,
-      "em_bond_index": 3556.12,
+      "us_5y_breakeven": 2.17,
+      "em_bond_index": 3555.15,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
       "rba_rate": 4.1,
@@ -91,19 +91,19 @@
       "cn_2y": 1.55,
       "cn_10y": 1.8,
       "us_2y": 4.85,
-      "us_5y": 4.86,
+      "us_5y": 4.87,
       "us_10y": 5.04,
-      "us_30y": 5.43
+      "us_30y": 5.44
     },
     "change_1w": {
       "fed_funds": 0.0,
       "ecb_refi": 0.0,
       "de_10y": 0.0,
       "jp_10y": 0.0,
-      "vix": -1.67,
+      "vix": -2.53,
       "us_10y_breakeven": 0.01,
-      "us_5y_breakeven": 0.0,
-      "em_bond_index": 0.47,
+      "us_5y_breakeven": 0.01,
+      "em_bond_index": -0.5,
       "boj_rate": 0.0,
       "boe_rate": 0.0,
       "rba_rate": 0.0,
@@ -116,9 +116,9 @@
       "cn_2y": 0.0,
       "cn_10y": 0.0,
       "us_2y": -0.01,
-      "us_5y": -0.01,
+      "us_5y": 0.0,
       "us_10y": 0.01,
-      "us_30y": 0.01
+      "us_30y": 0.02
     }
   },
   "indicators": {
@@ -128,20 +128,24 @@
   "market_indicators": {
     "date": "2026-12-28",
     "values": {
-      "vix": 15.68,
+      "vix": 14.82,
       "us_10y_breakeven": 2.17,
-      "us_5y_breakeven": 2.16,
-      "em_bond_index": 3556.12
+      "us_5y_breakeven": 2.17,
+      "em_bond_index": 3555.15
     }
   },
   "alerts": [
     {
       "type": "info",
-      "message": "MXN/USD moved -0.54% today"
+      "message": "BRL/USD moved +0.50% today"
+    },
+    {
+      "type": "info",
+      "message": "INR/USD moved +0.66% today"
     }
   ],
   "meta": {
-    "updated": "2026-12-28T07:41:11.572670",
+    "updated": "2026-12-28T23:10:26.330091",
     "source": "Rates Monitor (GH Actions)"
   }
 }
