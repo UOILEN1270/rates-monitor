@@ -69,15 +69,15 @@
     }
   },
   "rates": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "values": {
       "fed_funds": 3.88,
       "ecb_refi": 2.9,
       "de_10y": 3.2955,
       "jp_10y": 2.64,
       "vix": 16.82,
-      "us_10y_breakeven": 2.16,
-      "us_5y_breakeven": 2.15,
+      "us_10y_breakeven": 2.2,
+      "us_5y_breakeven": 2.22,
       "em_bond_index": 3551.99,
       "boj_rate": 0.5,
       "boe_rate": 4.25,
@@ -101,8 +101,8 @@
       "de_10y": 0.0,
       "jp_10y": 0.0,
       "vix": 1.14,
-      "us_10y_breakeven": -0.01,
-      "us_5y_breakeven": -0.01,
+      "us_10y_breakeven": 0.03,
+      "us_5y_breakeven": 0.06,
       "em_bond_index": -4.13,
       "boj_rate": 0.0,
       "boe_rate": 0.0,
@@ -122,11 +122,11 @@
     "cn_us_10y": -341.0
   },
   "market_indicators": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "values": {
       "vix": 16.82,
-      "us_10y_breakeven": 2.16,
-      "us_5y_breakeven": 2.15,
+      "us_10y_breakeven": 2.2,
+      "us_5y_breakeven": 2.22,
       "em_bond_index": 3551.99
     }
   },
@@ -141,7 +141,7 @@
     }
   ],
   "meta": {
-    "updated": "2026-12-31T20:22:52.377495",
+    "updated": "2027-01-01T07:50:43.403010",
     "source": "Rates Monitor (GH Actions)"
   }
 }
